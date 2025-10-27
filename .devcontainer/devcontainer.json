@@ -1,0 +1,14 @@
+// .devcontainer/devcontainer.json
+{
+  "name": "dotnet-monprojetapi",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "postCreateCommand": "dotnet restore",
+  "forwardPorts": [5000],
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  }
+}
+
